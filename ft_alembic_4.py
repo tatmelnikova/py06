@@ -8,5 +8,3 @@ print(f"Testing create_air: {alchemy.create_air()}")
 print("Now show that not all functions can be reached")
 print("This will raise an exception!")
 alchemy.create_earth()
-
-print(e.__traceback__)
